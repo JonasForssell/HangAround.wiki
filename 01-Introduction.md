@@ -16,3 +16,9 @@ Look elsewhere if:
 - You expect good print quality
 - You expect fast prints
 - Want to print ABS and other materials that need heated bed
+
+Order parts and start your build if you expect:
+- To learn a lot
+- To have fun
+- To impress friends
+
