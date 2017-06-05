@@ -10,3 +10,4 @@ To acheve this, we use low cost geared steppers normally used in appliances such
 The frame is eliminated. Instead the printer is suspended under a table.
 
 The design builds on the fantastic work of the Hangprinter to achieve these goals.
+Other inspiration comes from the ToyPrinter project.
