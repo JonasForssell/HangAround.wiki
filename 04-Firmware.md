@@ -6,7 +6,8 @@ There is really only one unique setting for HangAround. This setting is defined 
 I have chosen to skip the spool windup algorithm for now and opt for a specific hard coded setting:
 
 First comment out the spool algorithm
-`//===========================================================================
+`
+//===========================================================================
 //============================= Steps per unit ==============================
 //===========================================================================
 // If you want the experimental line buildup compensation feature with your Hangprinter, uncomment this.
@@ -16,7 +17,8 @@ First comment out the spool algorithm
 Next select the following hard coded values
 
 
-`// If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
+`
+// If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
 // then constant ABCD values are calculated on the fly and used only used to calculate accelerations
 #if defined(EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE)
 #define DEFAULT_AXIS_STEPS_PER_UNIT   {0, 0, 0, 0, 134.0}
