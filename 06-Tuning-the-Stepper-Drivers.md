@@ -8,4 +8,6 @@ This apples for all the steppers apart from the extruder. These steppers are con
 
 In general, run the printer for a little while and be sure to feel with your hand on all steppers to make sure they not overheat. They should be warm but not so hot that you cannot hold your hand there. If they are cold or body temperature they run the risk of losing steps which will ruin your print.
 
-Experiment with a few prints and see.
+Experiment with a few prints and see. Here is a video to show the principle
+[Setting the stepper current](https://www.pololu.com/blog/484/video-setting-the-current-limit-on-pololu-stepper-motor-driver-carriers)
+
