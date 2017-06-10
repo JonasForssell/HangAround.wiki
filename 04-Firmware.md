@@ -13,28 +13,29 @@ First comment out the spool algorithm
     //===========================================================================`
     // If you want the experimental line buildup compensation feature with your Hangprinter, uncomment this.`
     //#define EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE`
-``
+
 
 Next select the following hard coded values
 
 
 ``
-// If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
-// then constant ABCD values are calculated on the fly and used only used to calculate accelerations
-#if defined(EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE)
-#define DEFAULT_AXIS_STEPS_PER_UNIT   {0, 0, 0, 0, 134.0}
-#else
-// Hard coded calibration values for HangAround geometry
-#define DEFAULT_AXIS_STEPS_PER_UNIT   {26.8, 26.8, 26.8, 140.0, 89.0}  // steps per unit with no line on spools for Hangprinter
-#endif
+    // If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
+    // then constant ABCD values are calculated on the fly and used only used to calculate accelerations
+    #if defined(EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE)
+    #define DEFAULT_AXIS_STEPS_PER_UNIT   {0, 0, 0, 0, 134.0}
+    #else
+    // Hard coded calibration values for HangAround geometry
+    #define DEFAULT_AXIS_STEPS_PER_UNIT   {26.8, 26.8, 26.8, 140.0, 89.0}  // steps per unit with no line on spools for Hangprinter
+    #endif
 
-#define DEFAULT_MAX_FEEDRATE          {16, 16, 16, 2, 10}    // (mm/sec)
-#define DEFAULT_MAX_ACCELERATION      {300,300,300,300,10000}    // X, Y, Z, E maximum start speed for accelerated moves.
+    #define DEFAULT_MAX_FEEDRATE          {16, 16, 16, 2, 10}    // (mm/sec)
+    #define DEFAULT_MAX_ACCELERATION      {300,300,300,300,10000}    // X, Y, Z, E maximum start speed for 
+    accelerated moves.
 
-#define DEFAULT_ACCELERATION          150    // X, Y, Z and E max acceleration in mm/s^2 for printing moves
-#define DEFAULT_RETRACT_ACCELERATION  17   // X, Y, Z and E max acceleration in mm/s^2 for retracts
+    #define DEFAULT_ACCELERATION          150    // X, Y, Z and E max acceleration in mm/s^2 for printing moves
+    #define DEFAULT_RETRACT_ACCELERATION  17   // X, Y, Z and E max acceleration in mm/s^2 for retracts
 
-#define DEFAULT_NOMINAL_FILAMENT_DIA 1.75
+    #define DEFAULT_NOMINAL_FILAMENT_DIA 1.75
 
 // Offset of the extruders (uncomment if using more than one and relying on firmware to position when changing).
 // The offset has to be X=0, Y=0 for the extruder 0 hotend (default extruder).
