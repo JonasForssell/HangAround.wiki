@@ -8,7 +8,7 @@ In case there is no color marking on the cables, measure the resistance between 
 
 
 
-[Here](http://www.jangeox.be/2013/10/change-unipolar-28byj-48-to-bipolar.html) is a good description on how to convert to bipolar stepper.
+[Here](http://www.jangeox.be/2013/10/change-unipolar-28byj-48-to-bipolar.html) is a good description on how to convert to bipolar stepper, but you do not need to open the back and cut the circuit board. It is enough to rearrange the connections because we will be running at full step mode on the drivers.
 
 When connecting to the Ramps board, make sure to not connect the red line. This should be left unconnected.
 
