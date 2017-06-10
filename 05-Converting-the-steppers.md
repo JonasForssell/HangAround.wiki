@@ -2,7 +2,13 @@ To make the steppers work with the RAMPS board drivers, they need to be converte
 
 This can be done by using a small needle or a knife to press the back side of each connector in order to be able to pull them out from the contact housing.
 
-They should then be rearranged in the order: Pink, Orange, Yeallo, Blue and finally Red.
+They should then be rearranged in the order: Pink, Orange, Yellow, Blue and finally Red.
+
+In case there is no color marking on the cables, measure the resistance between each two connections to figure out which ones are connected. The Pink and Orange should be connected. The yellow and Blue should be the second connection. The Red are connected to all of them.
+
+
+
+[Here](http://www.jangeox.be/2013/10/change-unipolar-28byj-48-to-bipolar.html) is a good description on how to convert to bipolar stepper.
 
 When connecting to the Ramps board, make sure to not connect the red line. This should be left unconnected.
 
