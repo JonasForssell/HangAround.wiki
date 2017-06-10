@@ -1,4 +1,4 @@
-HangAround uses the same firmware as HangPrinter which is the parent design.
+HangAround uses the same firmware as HangPrinter which is its parent design.
 
 [HangPrinter](https://github.com/tobbelobb/hangprinter)
 
