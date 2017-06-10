@@ -7,7 +7,7 @@ I have chosen to skip the spool windup algorithm for now and opt for a specific 
 
 First comment out the spool algorithm
 
-``  
+`
     //===========================================================================`
     //============================= Steps per unit ==============================`
     //===========================================================================`
@@ -18,7 +18,7 @@ First comment out the spool algorithm
 Next select the following hard coded values
 
 
-``
+`
 // If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
     // then constant ABCD values are calculated on the fly and used only used to calculate accelerations
     #if defined(EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE)
