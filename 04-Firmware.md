@@ -19,7 +19,7 @@ Next select the following hard coded values
 
 
 ``
-    // If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
+// If EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE is enabled
     // then constant ABCD values are calculated on the fly and used only used to calculate accelerations
     #if defined(EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE)
     #define DEFAULT_AXIS_STEPS_PER_UNIT   {0, 0, 0, 0, 134.0}
