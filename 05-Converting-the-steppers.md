@@ -11,5 +11,7 @@ When connecting to the Ramps board, make sure to not connect the red line. This 
 The steppers are connected as follows:
 
 A, B and C motor to the X, Y and Z connections.
+
 The D-motor (the one drivning the big spool) should be connected to E1 (Extruder 1)
+
 Extruder 0 (E0) should be connected to the two steppers driving the extruder. These should be connected in parallell so you need to design and make a y-split connection or similar.
