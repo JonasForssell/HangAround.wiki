@@ -7,13 +7,12 @@ I have chosen to skip the spool windup algorithm for now and opt for a specific 
 
 First comment out the spool algorithm
 
-`
     //===========================================================================
     //============================= Steps per unit ==============================
     //===========================================================================
     // If you want the experimental line buildup compensation feature with your Hangprinter, uncomment this.
     //#define EXPERIMENTAL_LINE_BUILDUP_COMPENSATION_FEATURE
-`
+
 
 Next select the following hard coded values
 
