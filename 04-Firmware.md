@@ -3,6 +3,28 @@ HangAround uses the same firmware as HangPrinter which is its parent design.
 [HangPrinter](https://github.com/tobbelobb/hangprinter)
 
 There is really only one unique setting for HangAround. This setting is defined in the file Configuration.h in the Marlin firmware
+
+Due to the high ratio on the steppers we need to lower the resolution for the Mega to keep up
+
+    // Make delta curves from many straight lines (linear interpolation).
+    // This is a trade-off between visible corners (not enough segments)
+    // and processor overload (too many expensive sqrt calls).
+    #define DELTA_SEGMENTS_PER_SECOND 5
+
+Next, the geometry of the HangAround is set up in the initial part of the file
+
+    #define ANCHOR_A_X 0.00
+    #define ANCHOR_A_Y -395.0
+    #define ANCHOR_A_Z -45.0
+    #define ANCHOR_B_X 342.0
+    #define ANCHOR_B_Y 197.5
+    #define ANCHOR_B_Z -45.0
+    #define ANCHOR_C_X -340.9
+    #define ANCHOR_C_Y 197.5
+    #define ANCHOR_C_Z -45.0
+    // It's assumed that ceiling frame part is directly above origo
+    #define ANCHOR_D_Z 1005.0 // measured along vertical line, from fish eye to anchor point.
+
 I have chosen to skip the spool windup algorithm for now and opt for a specific hard coded setting:
 
 First comment out the spool algorithm
